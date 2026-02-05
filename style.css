@@ -1,0 +1,96 @@
+.top-bar{
+    float: right;
+    right:0px;
+}
+
+.logo{
+    position: fixed;
+    transition: ease-in-out 1s ;
+}
+.logo:hover{
+    transition-property: all;
+    margin-left: 5px;
+    transform: scale(1.1);
+    transition-duration: 0.4s;
+    text-decoration: underline;
+}
+
+.mybtn{
+    transition: ease-in-out 0.5s;
+}
+
+.mybtn:hover{
+    transition-property: all;
+    transform: scale(1.2);
+}
+
+.bar{
+    background-color: burlywood;
+    width: 100%;
+    height: 40px;
+}
+
+
+#img{
+    width: 350px;
+    border-radius: 50%;
+    position: relative;
+    margin-left: 150px;
+    margin-top: 100px;
+    transition: ease-in-out 0.4s;
+    filter: grayscale(100%);
+    transition: all linear;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    align-items: center; */
+}
+#img:hover{
+    filter: grayscale(0%);
+    transition-duration: 0.4s;
+}
+
+span{
+    position: absolute;
+    margin-bottom: 200px;
+    margin-top: 150px;
+}
+
+#about-us{
+    background-color: black;
+    color: white;
+    margin-top: 100px;
+}
+
+#skills{
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    margin-left: 300px;
+}
+
+#Hobbies{
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    margin-left: 700px;
+    margin-top: 0px;
+}
+
+#education{
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 300px;
+    height: 200px;
+    position: absolute;
+    margin-top: 350px;
+    margin-left: 450px;
+}
+
+#Contact{
+    margin-top: 600px;
+}
